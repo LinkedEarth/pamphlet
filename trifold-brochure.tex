@@ -1,0 +1,193 @@
+\documentclass[notumble,nofoldmark,letterpaper]{leaflet}
+
+% Packages
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{qrcode}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{tikz}
+
+% LinkedEarth Color Palette
+\definecolor{primaryblue}{HTML}{4A7BA7}
+\definecolor{secondaryblue}{HTML}{6B9BC3}
+\definecolor{accentblue}{HTML}{2E5F7F}
+\definecolor{backgroundgray}{HTML}{f8f9fa}
+
+% Font Setup
+% Using system fonts that are reliably available
+\setmainfont{Helvetica Neue}  % Clean sans-serif for body text
+\newfontfamily\headingfont{Arial}  % Bold, clear headers
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accentblue,
+    urlcolor=accentblue,
+    pdfauthor={LinkedEarth},
+    pdftitle={LinkedEarth Tri-Fold Brochure}
+}
+
+% Custom commands
+\newcommand{\panelheader}[1]{%
+    {\headingfont\fontsize{18}{22}\selectfont\textcolor{primaryblue}{\MakeUppercase{#1}}}\\[4pt]
+    {\color{primaryblue}\rule{\linewidth}{2pt}}\\[8pt]
+}
+
+\newcommand{\sectionheader}[1]{%
+    {\headingfont\fontsize{12}{14}\selectfont\textcolor{primaryblue}{\textbf{#1}}}\\[4pt]
+}
+
+\newcommand{\toolitem}[2]{%
+    \textbf{\textcolor{primaryblue}{#1}} -- #2\\[2pt]
+}
+
+% List formatting
+\setlist[itemize]{leftmargin=*, itemsep=2pt, parsep=0pt, topsep=4pt}
+
+% Page setup
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\begin{document}
+
+% =============================================================================
+% PANEL 1: FRONT COVER (Outside Right)
+% =============================================================================
+\section*{}
+\vspace*{0.5cm}
+
+\begin{center}
+\includegraphics[width=0.9\textwidth]{assets/LinkedEarth_square_large.png}
+\end{center}
+
+
+\vspace{1cm}
+
+\begin{center}
+{\headingfont\fontsize{14}{24}\selectfont\textcolor{secondaryblue}{\MakeUppercase{A collaboratory for the}}}\\
+\vspace{0.5cm}
+{\headingfont\fontsize{14}{24}\selectfont\textcolor{secondaryblue}{\MakeUppercase{future of past climates}}}
+
+\end{center}
+
+\vspace{2cm}
+
+\begin{center}
+\qrcode[height=1.2in]{https://linked.earth/}\\[8pt]
+{\small\textcolor{accentblue}{\textbf{https://linked.earth}}}
+\end{center}
+
+\vfill
+
+
+
+% =============================================================================
+% INSIDE PANELS (2, 3, 4): LinkedEarth Diagram
+% =============================================================================
+\newpage
+\section*{}
+\vspace*{-1cm}
+\begin{center}
+\includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{assets/LinkedEarth_diagram.pdf}
+\end{center}
+\newpage
+\section*{}
+\newpage
+\section*{}
+
+% =============================================================================
+% PANEL 5: TRAINING & WORKSHOPS (Outside Middle - Back Flap)
+% =============================================================================
+\newpage
+\panelheader{Training \& Tools}
+
+\sectionheader{Upcoming In-Person Training}
+
+\textbf{\textcolor{primaryblue}{PReSto Workshop}}\\
+June 2-4, 2026\\
+Marina Del Rey, CA
+
+Learn to customize and visualize paleoclimate reconstructions using the PReSto Platform. This hands-on workshop covers:
+
+\begin{itemize}[leftmargin=10pt]
+\item Accessing paleoclimate reconstructions
+\item Visualizing and comparing published data
+\item Customizing reconstructions with your own parameters
+\end{itemize}
+
+Registration: \href{https://linked.earth/presto-workshop-2026/}{linked.earth/presto-workshop-2026}
+
+\vspace{8pt}
+\sectionheader{Get Started with LinkedEarth Tools}
+
+\begin{center}
+\qrcode[height=0.9in]{https://linked.earth/training}\\[4pt]
+\end{center}
+
+\textbf{\textcolor{primaryblue}{LeapFROGS Platform}}\\
+Interactive Python \& R modules on FAIR and open science practices
+
+\textbf{\textcolor{primaryblue}{Pyleoclim Tutorials}}\\
+Executable Jupyter Book walkthroughs for timeseries analysis
+
+\textbf{\textcolor{primaryblue}{GeoChronR Vignettes}}\\
+R package examples for age modeling
+
+\textbf{\textcolor{primaryblue}{PaleoBooks Gallery}}\\
+Science workflow examples from published research
+
+\textbf{\textcolor{primaryblue}{YouTube Channel}}\\
+Video tutorials and lectures
+
+
+% =============================================================================
+% PANEL 6: JOIN OUR COMMUNITY (Outside Left - Back)
+% =============================================================================
+\newpage
+\panelheader{Join Our Community}
+
+LinkedEarth brings together paleoclimate experts and data scientists from around the world.
+
+\vspace{6pt}
+\sectionheader{How to Participate}
+
+\faIcon{comments} \textbf{Discourse Forum}\\
+\href{https://discourse.linked.earth}{discourse.linked.earth}\\
+Ask questions and get support
+
+\vspace{4pt}
+\faIcon{slack} \textbf{Slack Workspace}\\
+Email \href{mailto:linkedearth@gmail.com}{linkedearth@gmail.com} to join\\
+Real-time collaboration
+
+\vspace{4pt}
+\faIcon{github} \textbf{GitHub}\\
+\href{https://github.com/LinkedEarth}{github.com/LinkedEarth}\\
+Contribute code, report issues
+
+\vspace{4pt}
+\faIcon{medium} \textbf{Medium Blog}\\
+\href{https://medium.com/cyberpaleo}{medium.com/cyberpaleo}\\
+Read our latest articles
+
+\vspace{8pt}
+\sectionheader{Connect}
+
+\faIcon{envelope} \href{mailto:linkedearth@gmail.com}{linkedearth@gmail.com}
+
+\faIcon{twitter} \href{https://twitter.com/Linked_Earth}{@Linked\_Earth}
+
+\faIcon{globe} \href{https://bsky.app/profile/linkedearth.bsky.social}{Bluesky: linkedearth.bsky.social}
+
+\vspace{8pt}
+\sectionheader{AGU Treasure Hunt!}
+
+\begin{center}
+\qrcode[height=1.2in]{https://linked.earth/}\\[8pt]
+{\small\textcolor{accentblue}{\textbf{https://linked.earth/treasure-hunt}}}
+\end{center}
+
+\end{document}
